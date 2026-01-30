@@ -1,0 +1,90 @@
+body {
+    background: linear-gradient(to bottom, #040e70, #142e9e, #000000);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 98vh;
+}
+
+.taeguk {
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(circle at center, red 0%, red 50%, blue 50%, blue 100%);
+    border-radius: 50%;
+    border: black 2px solid;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+    position: relative;
+    animation-name: spin;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    overflow: hidden;
+}
+
+.taeguk {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: linear-gradient(to bottom, red 50%, blue 50%);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-text {
+    width: 100%;
+    color: black;
+    font-family: 'verdana', sans-serif;
+    font-size: 54px;
+    font-weight: bold;
+    text-shadow: 1px 1px 3px black;
+    background-color: white;
+    text-align: center;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.flag {
+    font-family: 'verdana', sans-serif;
+    font-size: 24px;
+    color: black;
+    text-shadow: 1px 1px 3px white;
+    background-color: white;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid black;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+    animation-name: flagcolor;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes flagcolor {
+    0% {
+        background-color: lightblue;
+    }
+
+    50% {
+        background-color: lightsteelblue
+    }
+
+    100% {
+        background-color: lightcyan;
+    }
+}
